@@ -106,3 +106,7 @@ uv run python -m evals.runner
 ## Status
 
 Version 1 is complete and frozen (D-028): the Telegram bot, the morning digest, the load check, the evals, the simulation and the demo video. The frozen state is the git tag `v1-freeze`. New features are added only when daily use shows a real gap. Next is a one-week trial of an open-source personal assistant with compass plugged in as a tool, to decide how much of the surrounding assistant is worth building.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
