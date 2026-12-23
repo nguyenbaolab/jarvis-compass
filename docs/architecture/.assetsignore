@@ -1,0 +1,13 @@
+# Config and local tooling must not be published as static assets.
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.assetsignore
+.wrangler
+.dev.vars*
+.env*
+node_modules
+.git
+.DS_Store
+Thumbs.db
+*.delivery.json

@@ -1,0 +1,10 @@
+{
+  // Static architecture page. Run Wrangler from this directory.
+  // Cloudflare Workers Builds should use root directory docs/architecture.
+  "name": "jarvis-compass-architecture",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  }
+}

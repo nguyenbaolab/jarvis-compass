@@ -765,8 +765,8 @@
     {
       "id": "routes-planning",
       "type": "backend",
-      "label": "Stub · planning endpoint (F14)",
-      "sublabel": "one-line docstring, no code",
+      "label": "Planning endpoint (F14)",
+      "sublabel": "planned, not built yet",
       "pos": [
         80,
         2000
@@ -779,15 +779,15 @@
         {
           "path": "src/api/routes_planning.py",
           "line": 1,
-          "label": "stub docstring, no code"
+          "label": "planned, not built yet"
         }
       ]
     },
     {
       "id": "clarify",
       "type": "backend",
-      "label": "Stub · clarify + session (F01, F02)",
-      "sublabel": "one-line docstrings, no code",
+      "label": "Clarify + session (F01, F02)",
+      "sublabel": "planned, not built yet",
       "pos": [
         380,
         2000
@@ -800,20 +800,20 @@
         {
           "path": "src/core/planning.py",
           "line": 1,
-          "label": "stub docstring, no code"
+          "label": "planned, not built yet"
         },
         {
           "path": "src/core/session.py",
           "line": 1,
-          "label": "stub docstring, no code"
+          "label": "planned, not built yet"
         }
       ]
     },
     {
       "id": "checkin",
       "type": "backend",
-      "label": "Stub · check-in (F10)",
-      "sublabel": "one-line docstring; the morning digest lives in scheduler/morning",
+      "label": "Check-in (F10)",
+      "sublabel": "morning digest lives in scheduler/morning",
       "pos": [
         700,
         2000
@@ -826,7 +826,7 @@
         {
           "path": "src/scheduler/checkin.py",
           "line": 1,
-          "label": "stub docstring, no code"
+          "label": "planned, not built yet"
         }
       ]
     }
@@ -834,7 +834,7 @@
   "boundaries": [
     {
       "kind": "region",
-      "label": "NOT BUILT: one-line stub files in src/",
+      "label": "Planned, not built yet",
       "wraps": [
         "routes-planning",
         "clarify",

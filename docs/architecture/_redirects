@@ -1,0 +1,2 @@
+# Serve the architecture page at the site root.
+/ /architecture 200
