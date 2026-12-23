@@ -787,13 +787,13 @@
       "id": "clarify",
       "type": "backend",
       "label": "Clarify + session (F01, F02)",
-      "sublabel": "planned, not built yet",
+      "sublabel": "session code not built; ask-back is in the prompt",
       "pos": [
-        380,
+        350,
         2000
       ],
       "size": [
-        270,
+        340,
         64
       ],
       "sources": [
@@ -812,10 +812,10 @@
     {
       "id": "checkin",
       "type": "backend",
-      "label": "Check-in (F10)",
-      "sublabel": "morning digest lives in scheduler/morning",
+      "label": "Evening check-in (F10)",
+      "sublabel": "morning digest already built in scheduler/morning",
       "pos": [
-        700,
+        710,
         2000
       ],
       "size": [

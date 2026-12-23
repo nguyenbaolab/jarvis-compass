@@ -4130,6 +4130,42 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       #theme-label, #preset-label, #present-label { display: none; }
     }
 
+    /* Phone reader: Archify keeps a minimum text size only from 1024px up.
+       Below that the SVG would shrink with the viewport and node labels
+       would fall to a few pixels. Hold a readable diagram width, pan inside
+       the frame, and wrap the view controls so Zoom in stays on screen. */
+    @media (max-width: 720px) {
+      html:not([data-embed="true"]):not([data-present="true"]) .diagram-container {
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+      }
+      html:not([data-embed="true"]):not([data-present="true"]) .diagram-container > svg {
+        width: 1124px;
+        min-width: 1124px;
+        max-width: none;
+        height: auto;
+      }
+      html:not([data-embed="true"]):not([data-present="true"]) .diagram-container {
+        padding-bottom: 7.25rem;
+      }
+      .diagram-nav {
+        position: fixed;
+        left: 0.5rem;
+        right: 0.5rem;
+        bottom: 0.5rem;
+        width: auto;
+        max-width: none;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        overflow: visible;
+      }
+      body {
+        padding-bottom: 7.5rem;
+      }
+    }
+
     /* ==========================================================
        SVG SEMANTIC CLASSES — use these instead of inline fill/stroke
        ========================================================== */
@@ -5250,7 +5286,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Boundaries (behind everything) -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Planned, not built yet" x="50" y="1970" width="1100" height="118" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Planned, not built yet" x="50" y="1970" width="1110" height="118" rx="12" class="c-region" stroke-width="1"/>
 
         <!-- Connection paths (before components for correct z-order) -->
         <g data-graph-role="automatic-crossover" style="--step:0">
@@ -5699,26 +5735,26 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="context" x="205" y="2046" class="t-muted" font-size="9" text-anchor="middle">planned, not built yet</text>
         </g>
 
-        <g id="node-clarify" data-node-id="clarify" data-node-label="Clarify + session (F01, F02)" tabindex="0" role="button" aria-label="Focus Clarify + session (F01, F02), planned, not built yet, Planned, not built yet" aria-pressed="false" data-node-kind="backend" data-node-sublabel="planned, not built yet" data-node-context="Planned, not built yet">
-          <title>Clarify + session (F01, F02) · planned, not built yet · Planned, not built yet</title>
-          <rect x="380" y="2000" width="270" height="64" rx="8" class="c-mask"/>
-          <rect x="380" y="2000" width="270" height="64" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(386 2006) scale(0.6875)">
+        <g id="node-clarify" data-node-id="clarify" data-node-label="Clarify + session (F01, F02)" tabindex="0" role="button" aria-label="Focus Clarify + session (F01, F02), session code not built; ask-back is in the prompt, Planned, not built yet" aria-pressed="false" data-node-kind="backend" data-node-sublabel="session code not built; ask-back is in the prompt" data-node-context="Planned, not built yet">
+          <title>Clarify + session (F01, F02) · session code not built; ask-back is in the prompt · Planned, not built yet</title>
+          <rect x="350" y="2000" width="340" height="64" rx="8" class="c-mask"/>
+          <rect x="350" y="2000" width="340" height="64" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(356 2006) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="515" y="2030" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Clarify + session (F01, F02)</text>
-        <text data-detail="context" x="515" y="2046" class="t-muted" font-size="9" text-anchor="middle">planned, not built yet</text>
+          <text data-node-label="" data-detail-anchor="" x="520" y="2030" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Clarify + session (F01, F02)</text>
+        <text data-detail="context" x="520" y="2046" class="t-muted" font-size="9" text-anchor="middle">session code not built; ask-back is in the prompt</text>
         </g>
 
-        <g id="node-checkin" data-node-id="checkin" data-node-label="Check-in (F10)" tabindex="0" role="button" aria-label="Focus Check-in (F10), morning digest lives in scheduler/morning, Planned, not built yet" aria-pressed="false" data-node-kind="backend" data-node-sublabel="morning digest lives in scheduler/morning" data-node-context="Planned, not built yet">
-          <title>Check-in (F10) · morning digest lives in scheduler/morning · Planned, not built yet</title>
-          <rect x="700" y="2000" width="420" height="68" rx="8" class="c-mask"/>
-          <rect x="700" y="2000" width="420" height="68" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(706 2006) scale(0.6875)">
+        <g id="node-checkin" data-node-id="checkin" data-node-label="Evening check-in (F10)" tabindex="0" role="button" aria-label="Focus Evening check-in (F10), morning digest already built in scheduler/morning, Planned, not built yet" aria-pressed="false" data-node-kind="backend" data-node-sublabel="morning digest already built in scheduler/morning" data-node-context="Planned, not built yet">
+          <title>Evening check-in (F10) · morning digest already built in scheduler/morning · Planned, not built yet</title>
+          <rect x="710" y="2000" width="420" height="68" rx="8" class="c-mask"/>
+          <rect x="710" y="2000" width="420" height="68" rx="8" class="c-backend" data-animate="node" style="--step:12" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(716 2006) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="910" y="2032" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Check-in (F10)</text>
-        <text data-detail="context" x="910" y="2048" class="t-muted" font-size="9" text-anchor="middle">morning digest lives in scheduler/morning</text>
+          <text data-node-label="" data-detail-anchor="" x="920" y="2032" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Evening check-in (F10)</text>
+        <text data-detail="context" x="920" y="2048" class="t-muted" font-size="9" text-anchor="middle">morning digest already built in scheduler/morning</text>
         </g>
 
         <!-- Connection labels -->
@@ -5869,7 +5905,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
         <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Planned, not built yet">
-          <rect data-graph-role="structural-frame-label-mask" x="54" y="1980" width="215.2" height="16" rx="3" class="c-mask"/>
+          <rect data-graph-role="structural-frame-label-mask" x="54" y="1980" width="128.8" height="16" rx="3" class="c-mask"/>
           <text data-boundary-label="" x="58" y="1993" class="t-cloud" font-size="9" font-weight="600">Planned, not built yet</text>
         </g>
 
