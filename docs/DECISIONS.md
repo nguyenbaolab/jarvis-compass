@@ -114,7 +114,7 @@
 **Quyết định:** Mọi proactive check-in (nhắc việc sáng, hỏi tiến độ tối) phải dùng remote push — server cloud tự giữ đồng hồ, tự chạy cron job độc lập, không phụ thuộc điện thoại/client có mở app hay không. Giai đoạn 1 dùng Telegram Bot API; Giai đoạn 2 (app Android riêng) dùng Firebase Cloud Messaging (FCM), tuyệt đối không dùng AlarmManager/WorkManager cục bộ.
 
 **Lý do:**
-- Quan sát thực tế từ app Chino's Store: bug "phải mở app trước 11h thì mới nhận thông báo lúc 11h" là triệu chứng của local scheduling (app tự đặt lịch bằng AlarmManager/WorkManager, chỉ hoạt động nếu app đã từng mở để đăng ký lịch) — không được lặp lại lỗi này
+- Quan sát thực tế từ app Varasto: bug "phải mở app trước 11h thì mới nhận thông báo lúc 11h" là triệu chứng của local scheduling (app tự đặt lịch bằng AlarmManager/WorkManager, chỉ hoạt động nếu app đã từng mở để đăng ký lịch) — không được lặp lại lỗi này
 - Telegram app có background service ưu tiên cao từ hệ thống, nhận push ngay cả khi client chưa mở app hôm đó
 
 **Trade-off:** Không có, đây là nguyên tắc bắt buộc không đánh đổi — do đã có tiền lệ lỗi thực tế.
